@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large media — keep these out of git (use Git LFS or share separately)
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.wav
+*.aiff
+*.flac
+*.mp3
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

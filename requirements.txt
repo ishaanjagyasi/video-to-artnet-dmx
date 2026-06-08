@@ -1,0 +1,13 @@
+# Core: video decode + Art-Net output (movie_to_dmx.py / cylinder_player.py)
+opencv-python>=4.8
+numpy>=1.24
+stupidArtnet>=1.6
+
+# Optional: audio-synced playback (--audio)
+sounddevice>=0.4
+soundfile>=0.12
+
+# Optional: 3D LED simulator (cylinder_sim.py)
+pyqtgraph>=0.13
+PyQt5>=5.15
+PyOpenGL>=3.1
