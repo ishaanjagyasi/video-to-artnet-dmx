@@ -13,18 +13,17 @@ for your own rig.
 ```
 video file ──> movie_to_dmx.py ──Art-Net/UDP──> LED controller ──> fixture
                      │
-                     └────────────────────────> cylinder_sim.py (3D preview)
+                     └───────────────────> example/cylinder_sim.py (3D preview)
 ```
 
 ## What's here
 
 | File | Purpose |
 |------|---------|
-| `movie_to_dmx.py`   | **Generic template.** CLI-driven; works with any video and any strips × pixels layout. Start here. |
-| `cylinder_player.py` | Worked example: a fixed 16×150 LED cylinder, config hard-coded at the top of the file. |
-| `cylinder_sim.py`    | 3D simulator. Listens for Art-Net and renders the LEDs as a rotatable cylinder — test with no hardware. |
-| `DMX_to_RGB_tox.tox` | TouchDesigner component (alternative receiver). |
-| `requirements.txt`   | Python dependencies. |
+| `movie_to_dmx.py`            | **Generic template.** CLI-driven; works with any video and any strips × pixels layout. Start here. |
+| `example/cylinder_player.py` | Worked example: a fixed 16×150 LED cylinder, config hard-coded at the top of the file. |
+| `example/cylinder_sim.py`    | 3D simulator. Listens for Art-Net and renders the LEDs as a rotatable cylinder — test with no hardware. |
+| `requirements.txt`           | Python dependencies. |
 
 > **Note:** the sample `show.mov` / `track.wav` are not committed (see
 > `.gitignore`). Supply your own media.
@@ -51,7 +50,7 @@ pip install -r requirements.txt
 **1. Preview with no hardware** — run the simulator in one terminal:
 
 ```bash
-python cylinder_sim.py
+python example/cylinder_sim.py
 ```
 
 **2. Play a video into it** in another terminal:
